@@ -1,0 +1,5 @@
+Currently, the blackjack code and executable has been tested on a windows 11 machine, 
+formatting/escape character issues may appear on other versions.
+
+the assembly code was written to be compiled with the NASM compiler, 
+so disassembled syntax may look different from code written for a different compiler.
