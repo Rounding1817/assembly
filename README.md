@@ -7,6 +7,8 @@ A collection of my personal assembly projects. I'm using this repo to learn and 
 | Project | Description |
 |---------|-------------|
 | [`blackjack`](blackjack/) | A console blackjack game for Windows, written in NASM (x64). Hit or stand against the dealer. |
+| [`guessGame`](guessGame/) | A console guessing game game for Windows, written in NASM (x64). The computer generates a number and you have 4 tries to guess it. |
+| [`sorter`](sorter/) | A console list sorter for Windows, written in NASM (x64). Prints a predefined list, then sorts it and prints the sorted list. (WIP) |
 
 ## Building
 
