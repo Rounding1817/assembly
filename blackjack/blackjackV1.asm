@@ -290,7 +290,7 @@ start:
 		call outputHandler ; loads the value I want to turn into ASCII and sends it to the outputHandler
 		valueOutput:
 			lea rdx, numOut
-			mov r8, 16
+			mov r8, 2
 			call print
 			add rsp, 40
 			ret
@@ -312,8 +312,8 @@ start:
 
 		mov [dealerPublicHandValue], rcx ; move swapped bytes back into dealerHand to output
 
-		lea rdx, [dealerPublicHandValue]
-		mov r8, 8	; a card is 2 bytes: 1 byte for the suit and
+		lea rdx, [dealerPublicHandValue+3]
+		mov r8, 5	; a card is 2 bytes: 1 byte for the suit and
 					; 1 for the rank, but we also want a space between
 					; which takes a byte
 					; so we read 3 bytes for one card.
@@ -329,7 +329,7 @@ start:
 			call outputHandler ; loads the value I want to turn into ASCII and sends it to the outputHandler
 			dealerHiddenValueOutput:
 				lea rdx, numOut
-				mov r8, 8
+				mov r8, 2
 				call print
 				add rsp, 40
 				ret
