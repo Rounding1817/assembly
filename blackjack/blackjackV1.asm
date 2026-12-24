@@ -104,6 +104,7 @@ start:
 
 	mov edx, [consoleMode]
 	mov rcx, rbx
+	or 0x0004
 	call SetConsoleMode ; Enable ENABLE_VIRTUAL_TERMINAL_PROCESSING (for escape characters)
 
 	call clearTerminal
